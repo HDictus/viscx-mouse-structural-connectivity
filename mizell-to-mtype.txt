@@ -1,0 +1,34 @@
+L2a => early-bifurcating
+L2b => late-bifurcating
+L3a => large tufted
+L3b => large tufted
+L3c => small tufted
+L4a => tufted
+L4b => untufted
+L4c => untufted
+L5a => small-tufted
+L5b => small-tufted
+L5ET => large-tufted
+L5NP => small-tufted
+L6a => untufted
+L6b => small-tufted  NOTE: also contains IPCs
+L6CT => large-tufted
+L6c => small-tufted NOte: may also contain bipolar cells
+L6wm => N/A 
+
+
+
+
+
+
+
+
+
+Absent:
+L4_SSC
+L2_IPC
+L5_TPC:B
+L5_UPC
+L6_IPC
+L6 BPC
+L5_HPC
