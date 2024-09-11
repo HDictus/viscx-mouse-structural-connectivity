@@ -13,7 +13,7 @@ L5NP => small-tufted
 L6a => untufted
 L6b => small-tufted  NOTE: also contains IPCs
 L6CT => large-tufted
-L6c => small-tufted NOte: may also contain bipolar cells
+L6c => small-tufted NOTE: may also contain bipolar cells
 L6wm => N/A 
 
 

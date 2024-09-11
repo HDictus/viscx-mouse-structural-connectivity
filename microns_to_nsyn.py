@@ -34,6 +34,7 @@ def pick_layer(position):
         if position < b:
             return f"L{layer}"
         layer += 1
+
 cell_types['layer'] = [pick_layer(pos) for pos in cell_types['pt_position_um_y']]
 
 
@@ -136,3 +137,4 @@ plt.yticks(rotation=0)
 plt.show()
 pways
 pways.to_csv("connection_probability_schneider-mizell.csv")
+
